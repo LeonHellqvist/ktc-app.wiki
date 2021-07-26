@@ -8,4 +8,4 @@
 
 ## Bakgrund
 
-Detta projekt startades p.g.a hur många funktioner som Unikum saknade, såsom ett självständigt schema och en fungerar mobilapp.
+Detta projekt startades p.g.a hur många funktioner som Unikum saknade, såsom ett självständigt schema och en fungerande mobilapp.
